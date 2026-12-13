@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file. See
 [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.0.261](https://github.com/scratchfoundation/scratch-render-fonts/compare/v1.0.260...v1.0.261) (2026-12-13)
+
+
+### Bug Fixes
+
+* **deps:** lock file maintenance ([#365](https://github.com/scratchfoundation/scratch-render-fonts/issues/365)) ([faabcdd](https://github.com/scratchfoundation/scratch-render-fonts/commit/faabcddd4159ac55a875650343bb47343a710ef6))
+* **deps:** lock file maintenance ([#367](https://github.com/scratchfoundation/scratch-render-fonts/issues/367)) ([18ad13c](https://github.com/scratchfoundation/scratch-render-fonts/commit/18ad13c3ee94be2b8aa477c65d1437b1a5e2af7c))
+
 ## [1.0.260](https://github.com/scratchfoundation/scratch-render-fonts/compare/v1.0.259...v1.0.260) (2026-11-27)
 
 
